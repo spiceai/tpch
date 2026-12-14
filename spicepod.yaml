@@ -2,56 +2,56 @@ version: v1
 kind: Spicepod
 name: tpch
 datasets:
-  - from: s3://spiceai-demo-datasets/tpch/customer/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/customer/
     name: tpch.customer
     params:
       file_format: parquet
     acceleration:
       enabled: true
 
-  - from: s3://spiceai-demo-datasets/tpch/lineitem/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/lineitem/
     name: tpch.lineitem
     params:
       file_format: parquet
     acceleration:
       enabled: true
 
-  - from: s3://spiceai-demo-datasets/tpch/nation/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/nation/
     name: tpch.nation
     params:
       file_format: parquet
     acceleration:
       enabled: true
 
-  - from: s3://spiceai-demo-datasets/tpch/orders/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/orders/
     name: tpch.orders
     params:
       file_format: parquet
     acceleration:
       enabled: true
 
-  - from: s3://spiceai-demo-datasets/tpch/part/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/part/
     name: tpch.part
     params:
       file_format: parquet
     acceleration:
       enabled: true
 
-  - from: s3://spiceai-demo-datasets/tpch/partsupp/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/partsupp/
     name: tpch.partsupp
     params:
       file_format: parquet
     acceleration:
       enabled: true
 
-  - from: s3://spiceai-demo-datasets/tpch/region/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/region/
     name: tpch.region
     params:
       file_format: parquet
     acceleration:
       enabled: true
 
-  - from: s3://spiceai-demo-datasets/tpch/supplier/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/supplier/
     name: tpch.supplier
     params:
       file_format: parquet

@@ -110,14 +110,14 @@ Use text editor to open `./spicepods/spiceai/tpch/spicepod.yaml` file and enable
 
 Before:
 ```
-  - from: s3://spiceai-demo-datasets/tpch/customer/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/customer/
     name: customer
     acceleration:
       enabled: false
 ```
 After:
 ```
-  - from: s3://spiceai-demo-datasets/tpch/customer/
+  - from: s3://spice-datasets-gjezag77s0hu/tpch/customer/
     name: customer
     acceleration:
       enabled: true
